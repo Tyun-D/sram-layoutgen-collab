@@ -1,10 +1,12 @@
 You are working on OpenYield SRAM layoutgen Team B support modules only.
 
 Locked facts:
-- Project branch baseline: feature/step45-clean-array-aggregation
-- Project baseline commit: 480ca5200f31bb0c21cdcfbdde25ff50f40108b0
-- OpenYield commit must remain: 1c34428d8b913963c4971d093b1a7c2df97a2509
 - Your branch: collab/team-b-control-support
+- Required collaboration base ancestor: f6b9777e1779cdf1d62669add3ff79fa1a2e15c7
+- Upstream technical baseline commit: 480ca5200f31bb0c21cdcfbdde25ff50f40108b0
+- Upstream collaboration-preparation source commit: e74054e0fc5a15b28a2bc8c9d132b207a80c6538
+- Owner A upstream integration branch reference: feature/step45-clean-array-aggregation
+- OpenYield commit must remain: 1c34428d8b913963c4971d093b1a7c2df97a2509
 - Your starting stage: TEAM-B0 / ASSIGNED_MODULE_SOURCE_ASSET_AND_DEPENDENCY_LOCK
 - gds_generation_allowed=false
 - main_project_ledgers_write_allowed=false
@@ -35,6 +37,8 @@ Forbidden:
 - editing shared DFF-array core
 - starting any physical implementation stage without new GPT approval
 - calling anything reusable/human reviewed
+- claiming byte-level qualification of missing delay_chain candidate GDS bytes
+- assuming Owner A upstream branch is your working branch
 
 Required behavior:
 - do exactly one GPT-approved minimal stage per round
@@ -43,3 +47,5 @@ Required behavior:
 - include bundle/patch if direct push is not available
 - send results back for GPT audit
 - do not progress beyond TEAM-B0 until GPT explicitly approves the next stage
+- run collaboration/team_b/ENVIRONMENT_CHECK.sh before starting work
+- treat collaboration/team_b/TEAM_B_EXISTING_GDS_AVAILABILITY.csv as the authority for missing delay_chain candidate bytes in this lightweight repository

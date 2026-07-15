@@ -1,4 +1,12 @@
 {
+  "payload_content_commit": "02c710fc29915841962feeaa8f6c48754c0d45f0",
+  "payload_file_count": 1263,
+  "payload_bytes": 15965929,
+  "audit_layer_commit": "f6b9777e1779cdf1d62669add3ff79fa1a2e15c7",
+  "audit_layer_added_file_count": 5,
+  "final_pre_R1_tracked_file_count": 1268,
+  "final_pre_R1_tracked_bytes": 16063731,
+  "count_semantics_note": "Payload statistics and audit-layer statistics use different scopes. They must not be reported as the same final repository count.",
   "total_files": 1263,
   "total_bytes": 15965929,
   "largest_50_files": [

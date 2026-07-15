@@ -1,5 +1,16 @@
 # Collaboration Workflow
 
+Current lightweight collaboration branch:
+
+- `collab/team-b-control-support`
+- required base ancestor: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+
+Upstream references:
+
+- upstream accepted technical base: `480ca5200f31bb0c21cdcfbdde25ff50f40108b0`
+- upstream collaboration-preparation source commit: `e74054e0fc5a15b28a2bc8c9d132b207a80c6538`
+- Owner A upstream integration branch reference only: `feature/step45-clean-array-aggregation`
+
 Owner B should run `git switch collab/team-b-control-support`, then copy and fill `collaboration/team_b/TEAM_B_ENV.example`, then read `collaboration/team_b/START_HERE_GITHUB.md`.
 
 Per round, Owner B must:

@@ -2,13 +2,29 @@
 
 ## Goal
 
-Help close the remaining OpenYield control-support module backlog without touching project ledgers, reusable release assets, approved reusable GDS, OpenYield source, or Owner-A integration code.
+Close the remaining OpenYield control-support module backlog without touching project ledgers, reusable release assets, approved reusable GDS, OpenYield source, or Owner A integration code.
 
-## Locked Commits
+## Baselines
 
-- Project baseline branch: `feature/step45-clean-array-aggregation`
-- Project baseline commit: `480ca5200f31bb0c21cdcfbdde25ff50f40108b0`
+### A. Current Team-B GitHub collaboration baseline
+
+- Branch: `collab/team-b-control-support`
+- Required collaboration base: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+- Startup rule: current `HEAD` may move forward later, but it must keep `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7` as an ancestor.
+
+### B. Upstream full-project technical baseline
+
+- Accepted technical baseline commit: `480ca5200f31bb0c21cdcfbdde25ff50f40108b0`
+
+### C. Upstream collaboration-preparation source commit
+
+- Upstream source commit: `e74054e0fc5a15b28a2bc8c9d132b207a80c6538`
+- Owner A upstream integration branch reference: `feature/step45-clean-array-aggregation`
+
+### D. OpenYield lock
+
 - OpenYield locked commit: `1c34428d8b913963c4971d093b1a7c2df97a2509`
+- `OPENYIELD_ROOT` must point to Owner B's own clean checkout at that exact commit.
 
 ## Your Assigned Modules
 
@@ -18,14 +34,23 @@ Help close the remaining OpenYield control-support module backlog without touchi
 
 ## Hard Prohibitions
 
+- Do not start `TEAM-B0` execution until GPT audit explicitly authorizes that exact next stage.
 - Do not generate any new GDS unless a later GPT audit explicitly authorizes that exact next stage.
 - Do not start `Wave4A2`.
 - Do not start `TIME` or final `CONTROL_LOGIC` implementation.
 - Do not modify approved reusable GDS.
-- Do not modify `${OPENYIELD_ROOT}`.
+- Do not modify `OPENYIELD_ROOT`.
 - Do not modify the four project ledger files.
 - Do not change `next_stage_allowed`.
 - Do not seal or release anything yourself.
+
+## Existing GDS Scope
+
+- `TEAM-B0` may audit source topology, parameter binding, dependency closure, and metadata inventory only.
+- `delay_chain` historical candidates listed in `collaboration/team_b/TEAM_B_EXISTING_GDS_AVAILABILITY.csv` are metadata-only in this lightweight repository.
+- Do not claim byte-level GDS parsing or reuse qualification for missing candidate bytes.
+- If a later stage requires byte-level review, Owner A must provide a minimal candidate asset package outside GitHub.
+- Evidence tar packages still do not enter the lightweight GitHub repository.
 
 ## Stage Discipline
 
@@ -45,5 +70,6 @@ Help close the remaining OpenYield control-support module backlog without touchi
 
 - Stay inside `collaboration/ALLOWED_PATHS_TEAM_B.txt`.
 - Treat `collaboration/FORBIDDEN_PATHS_TEAM_B.txt` as read-only.
+- Run `collaboration/team_b/ENVIRONMENT_CHECK.sh` before every round.
 - Read `collaboration/EXISTING_GDS_QUALIFICATION_POLICY.md` before evaluating any prior artifact.
 - Use `collaboration/team_b/HANDOFF_TEMPLATE.md` for every submission.

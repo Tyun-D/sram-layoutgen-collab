@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "stage": "COLLAB-P0",
+      "evidence_basename": "COLLAB_P0_two_person_module_split_and_handoff_baseline_<retained_upstream>.tar.gz",
+      "sha256": null,
+      "retained_by": "Owner A",
+      "retention_status": "RETAINED_OUTSIDE_GITHUB",
+      "uploaded_to_GitHub": false
+    },
+    {
+      "stage": "Wave4A-R2",
+      "evidence_basename": "Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore_<retained_upstream>.tar.gz",
+      "sha256": null,
+      "retained_by": "Owner A",
+      "retention_status": "RETAINED_OUTSIDE_GITHUB",
+      "uploaded_to_GitHub": false
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "source_repository_role": "OWNER_A_FULL_EVIDENCE_REPOSITORY",
+  "source_current_branch": "feature/step45-clean-array-aggregation",
+  "source_current_commit": "e74054e0fc5a15b28a2bc8c9d132b207a80c6538",
+  "accepted_technical_base_commit": "480ca5200f31bb0c21cdcfbdde25ff50f40108b0",
+  "openyield_locked_commit": "1c34428d8b913963c4971d093b1a7c2df97a2509",
+  "snapshot_repository_role": "LIGHTWEIGHT_COLLABORATION_REPOSITORY",
+  "history_relation": "FRESH_SNAPSHOT_WITH_UPSTREAM_COMMIT_POINTER",
+  "source_git_status_short": [
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/Wave3H1_stage_report.json",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/Wave3H1_stage_report.md",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/commit_info.txt",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/evidence_package_report.json",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/git_show.patch",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/git_status.txt",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/SHA256SUMS",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/evidence_package_manifest.csv",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/evidence_package_manifest.json",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/git/commit_info.txt",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/git/git_show.patch",
+    " M outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/git/git_status.txt",
+    " M outputs/Wave3_DFF_BUF_hierarchical_pin_access_repair/current_supported_config/evidence_package_path.txt",
+    " M outputs/Wave3_DFF_BUF_human_review_seal/Wave3_DFF_BUF_human_review_seal_commit_info.txt",
+    " M outputs/Wave3_DFF_BUF_human_review_seal/Wave3_DFF_BUF_human_review_seal_git.diff",
+    " M outputs/Wave3_DFF_BUF_human_review_seal/evidence_package_path.txt",
+    " M outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/staged_allowlist_report.json",
+    " M outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/staged_allowlist_report.md",
+    " M outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/staged_allowlist_report.json",
+    " M outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/staged_allowlist_report.md",
+    "?? Wave3H1_DFF_BUF_release_evidence_hardening_final_20260713_101530.tar.gz",
+    "?? Wave3H1_DFF_BUF_release_evidence_hardening_final_20260713_101530.tar.gz.sha256",
+    "?? Wave3H1_DFF_BUF_release_evidence_hardening_final_20260713_101744.tar.gz",
+    "?? Wave3H1_DFF_BUF_release_evidence_hardening_final_20260713_101744.tar.gz.sha256",
+    "?? Wave3H1_R1_DFF_BUF_evidence_finalization_repair_20260713_110621.tar.gz",
+    "?? Wave3H1_R1_DFF_BUF_evidence_finalization_repair_20260713_110621.tar.gz.sha256",
+    "?? Wave3H1_R1_DFF_BUF_evidence_finalization_repair_20260713_110759.tar.gz",
+    "?? Wave3H1_R1_DFF_BUF_evidence_finalization_repair_20260713_110759.tar.gz.sha256",
+    "?? Wave3_DFF_BUF_hierarchical_pin_access_repair_final_20260713_005102.tar.gz",
+    "?? Wave3_DFF_BUF_human_review_seal_and_reusable_release_final_20260713_013634.tar.gz",
+    "?? Wave3_DFF_BUF_human_review_seal_and_reusable_release_final_20260713_013906.tar.gz",
+    "?? Wave4A_ADDR_DFF_source_topology_and_binding_lock_20260713_130311.tar.gz",
+    "?? Wave4A_ADDR_DFF_source_topology_and_binding_lock_20260713_130311.tar.gz.sha256",
+    "?? Wave4A_R1_ADDR_DFF_source_binding_validator_hardening_20260714_071321.tar.gz",
+    "?? Wave4A_R1_ADDR_DFF_source_binding_validator_hardening_20260714_071321.tar.gz.sha256",
+    "?? Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore_20260714_144608.tar.gz",
+    "?? Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore_20260714_144608.tar.gz.sha256",
+    "?? backups/",
+    "?? collaboration/artifacts/COLLAB_P0_two_person_baseline.SHA256SUMS",
+    "?? collaboration/artifacts/COLLAB_P0_two_person_baseline.bundle",
+    "?? collaboration/artifacts/COLLAB_P0_two_person_baseline.patch",
+    "?? collaboration/artifacts/COLLAB_P0_two_person_module_split_and_handoff_baseline_20260715_023659.tar.gz",
+    "?? collaboration/artifacts/COLLAB_P0_two_person_module_split_and_handoff_baseline_20260715_023659.tar.gz.sidecar.json",
+    "?? collaboration/artifacts/branch_worktree_verification.json",
+    "?? collaboration/artifacts/branch_worktree_verification.md",
+    "?? collaboration/artifacts/bundle_clone_verification.json",
+    "?? collaboration/artifacts/dirty_path_immutability_report.json",
+    "?? collaboration/artifacts/dirty_path_immutability_report.md",
+    "?? collaboration/artifacts/evidence_manifest.csv",
+    "?? collaboration/artifacts/evidence_manifest.json",
+    "?? collaboration/artifacts/final_commit_info.json",
+    "?? collaboration/artifacts/final_commit_info.txt",
+    "?? collaboration/artifacts/package_verification.json",
+    "?? collaboration/artifacts/push_result.json",
+    "?? collaboration/artifacts/push_result.txt",
+    "?? docs/evidence/R0_openram_audit_source_evidence.md",
+    "?? docs/openyield_layout_prototype_untracked_cleanup_plan.md",
+    "?? docs/test_M2R_full_sram_regeneration_report.json",
+    "?? docs/test_M2R_full_sram_regeneration_report.md",
+    "?? docs/test_M2_layoutgen_full_trial_report.json",
+    "?? docs/test_M2_layoutgen_full_trial_report.md",
+    "?? external_references/",
+    "?? outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/Wave3H1_DFF_BUF_release_evidence_hardening.bundle",
+    "?? outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/Wave3H1_DFF_BUF_release_evidence_hardening.patch",
+    "?? outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/git/Wave3H1_DFF_BUF_release_evidence_hardening.bundle",
+    "?? outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/git/Wave3H1_DFF_BUF_release_evidence_hardening.patch",
+    "?? outputs/Wave3H1_R1_DFF_BUF_evidence_finalization_repair/current_supported_config/Wave3H1_R1_DFF_BUF_evidence_finalization_repair.bundle",
+    "?? outputs/Wave3H1_R1_DFF_BUF_evidence_finalization_repair/current_supported_config/Wave3H1_R1_DFF_BUF_evidence_finalization_repair.patch",
+    "?? outputs/Wave3H1_R1_DFF_BUF_evidence_finalization_repair/current_supported_config/evidence_package_report.json",
+    "?? outputs/Wave3H1_R1_DFF_BUF_evidence_finalization_repair/current_supported_config/evidence_package_report.md",
+    "?? outputs/Wave3H1_R1_DFF_BUF_evidence_finalization_repair/current_supported_config/final_package_verification_report.json",
+    "?? outputs/Wave3H1_R1_DFF_BUF_evidence_finalization_repair/current_supported_config/package_root/",
+    "?? outputs/Wave3_DFF_BUF_composite_generation/current_supported_config/Wave3_DFF_BUF_closure_commit_info.txt",
+    "?? outputs/Wave3_DFF_BUF_composite_generation/current_supported_config/Wave3_DFF_BUF_closure_git.diff",
+    "?? outputs/Wave3_DFF_BUF_composite_generation/current_supported_config/_closure_drc_recheck/",
+    "?? outputs/Wave3_DFF_BUF_composite_generation/current_supported_config/_closure_negative_tests/",
+    "?? outputs/Wave3_DFF_BUF_hierarchical_pin_access_repair/current_supported_config/Wave3_DFF_BUF_hierarchical_pin_access_repair.bundle",
+    "?? outputs/Wave3_DFF_BUF_hierarchical_pin_access_repair/current_supported_config/Wave3_DFF_BUF_hierarchical_pin_access_repair.patch",
+    "?? outputs/Wave3_DFF_BUF_human_review_seal/Wave3_DFF_BUF_human_review_seal.bundle",
+    "?? outputs/Wave3_DFF_BUF_human_review_seal/Wave3_DFF_BUF_human_review_seal.patch",
+    "?? outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/Wave4A_R1_ADDR_DFF_source_binding_validator_hardening.bundle",
+    "?? outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/Wave4A_R1_ADDR_DFF_source_binding_validator_hardening.patch",
+    "?? outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/evidence_package_report.json",
+    "?? outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/evidence_package_report.md",
+    "?? outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/existing_dirty_path_immutability_report.json",
+    "?? outputs/Wave4A_ADDR_DFF_source_topology_and_binding_lock/current_supported_config/package_root/",
+    "?? outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore.bundle",
+    "?? outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore.patch",
+    "?? outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/evidence_package_report.json",
+    "?? outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/evidence_package_report.md",
+    "?? outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/existing_dirty_path_immutability_report.json",
+    "?? outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/package_root/",
+    "?? outputs/_tmp_wave3_repair_probe/",
+    "?? outputs/_tmp_wave3_repair_probe2/",
+    "?? outputs/openyield_validation/current_supported_config/top_level_candidate_drc.lyrdb",
+    "?? outputs/test_M2R_full_sram_regen/",
+    "?? outputs/test_M2_layoutgen_full_trial/",
+    "?? outputs/test_M8_cand1/",
+    "?? outputs/test_M8_cand2/",
+    "?? outputs/test_M8_cand3/",
+    "?? outputs/test_M8_cand4/",
+    "?? outputs/test_M8_probe/",
+    "?? outputs/test_M8_probe_base/",
+    "?? outputs/test_openyield_dff_overlap_exclusion/",
+    "?? outputs/test_openyield_gate_row_packing/",
+    "?? outputs/test_openyield_gate_row_vertical_abutment/",
+    "?? outputs/test_openyield_power_rail_overlap_packing/",
+    "?? outputs/test_openyield_rail_to_rail_abutment/",
+    "?? outputs/test_tmp_rail/"
+  ],
+  "source_repo_size_bytes": 765214506,
+  "source_tracked_file_count": 4334,
+  "source_largest_tracked_objects": [
+    {
+      "path": "outputs/openyield_drc_triage/current_supported_config/drc_marker_raw_extract.json",
+      "size": 25779826
+    },
+    {
+      "path": "outputs/openyield_drc_triage/current_supported_config/drc_marker_module_mapping.json",
+      "size": 20864647
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_64x64_wpr1/sram_64x64_wpr1_fd45.layout.json",
+      "size": 4083153
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_64x64_wpr1__sram_64x64_wpr1_fd45.layout.json",
+      "size": 4083153
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_64x64_wpr1/sram_64x64_wpr1_fd45.report.json",
+      "size": 3318089
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_64x64_wpr1__sram_64x64_wpr1_fd45.report.json",
+      "size": 3318089
+    },
+    {
+      "path": "outputs/M12N2_clean_openyield_sram_top/current_supported_config/openyield_sram_top_v1_64x8_graph.json",
+      "size": 2821559
+    },
+    {
+      "path": "outputs/M12C_control_logic_gap_definition/current_supported_config/M12C_control_logic_gap_clean_review.gds",
+      "size": 2701700
+    },
+    {
+      "path": "outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/package_root/git/git_show.patch",
+      "size": 2625568
+    },
+    {
+      "path": "outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/git_show.patch",
+      "size": 2625568
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_32x32_wpr1/sram_32x32_wpr1_fd45.layout.json",
+      "size": 2171908
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_32x32_wpr1__sram_32x32_wpr1_fd45.layout.json",
+      "size": 2171908
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_32x32_wpr1/sram_32x32_wpr1_fd45.report.json",
+      "size": 2004942
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_32x32_wpr1__sram_32x32_wpr1_fd45.report.json",
+      "size": 2004942
+    },
+    {
+      "path": "outputs/M12N2_clean_openyield_sram_top/current_supported_config/openyield_sram_top_v1_graph.json",
+      "size": 1919650
+    },
+    {
+      "path": "outputs/M12N2_clean_openyield_sram_top/current_supported_config/openyield_sram_top_v1_16x16_graph.json",
+      "size": 1919650
+    },
+    {
+      "path": "outputs/M11V_routing_power_connectivity_verification/current_supported_config/_drc_tmp/m11c2.lyrdb",
+      "size": 1668708
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_32x16_wpr1/sram_32x16_wpr1_fd45.report.json",
+      "size": 1658513
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_32x16_wpr1__sram_32x16_wpr1_fd45.report.json",
+      "size": 1658513
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_32x16_wpr1/sram_32x16_wpr1_fd45.layout.json",
+      "size": 1627111
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_32x16_wpr1__sram_32x16_wpr1_fd45.layout.json",
+      "size": 1627111
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_16x32_wpr2/sram_16x32_wpr2_fd45.report.json",
+      "size": 1480304
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_16x32_wpr2__sram_16x32_wpr2_fd45.report.json",
+      "size": 1480304
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_4x32_wpr1/sram_4x32_wpr1_fd45.layout.json",
+      "size": 1459338
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_4x32_wpr1__sram_4x32_wpr1_fd45.layout.json",
+      "size": 1459338
+    },
+    {
+      "path": "outputs/M12C_control_logic_gap_definition/current_supported_config/M12C_control_logic_gap_review.gds",
+      "size": 1454592
+    },
+    {
+      "path": "outputs/M12C_control_logic_gap_definition/current_supported_config/M12C_control_logic_gap_annotated_debug.gds",
+      "size": 1454592
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_4x32_wpr1/sram_4x32_wpr1_fd45.report.json",
+      "size": 1396022
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_4x32_wpr1__sram_4x32_wpr1_fd45.report.json",
+      "size": 1396022
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_16x32_wpr2/sram_16x32_wpr2_fd45.layout.json",
+      "size": 1381518
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_16x32_wpr2__sram_16x32_wpr2_fd45.layout.json",
+      "size": 1381518
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_8x64_wpr4/sram_8x64_wpr4_fd45.report.json",
+      "size": 1372047
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_8x64_wpr4__sram_8x64_wpr4_fd45.report.json",
+      "size": 1372047
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_16x16_wpr1/sram_16x16_wpr1_fd45.report.json",
+      "size": 1312519
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_16x16_wpr1__sram_16x16_wpr1_fd45.report.json",
+      "size": 1312519
+    },
+    {
+      "path": "outputs/M12O_openram_openyield_gap_audit/current_supported_config/M12O_openram_vs_layoutgen_gap_annotated_debug.gds",
+      "size": 1296968
+    },
+    {
+      "path": "outputs/M12O_openram_openyield_gap_audit/current_supported_config/M12O_openram_vs_layoutgen_gap_review.gds",
+      "size": 1296958
+    },
+    {
+      "path": "outputs/M12O_openram_openyield_gap_audit/current_supported_config/M12O_openram_vs_layoutgen_gap_clean_review.gds",
+      "size": 1296388
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_8x64_wpr4/sram_8x64_wpr4_fd45.layout.json",
+      "size": 1253895
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_8x64_wpr4__sram_8x64_wpr4_fd45.layout.json",
+      "size": 1253895
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_16x16_wpr1/sram_16x16_wpr1_fd45.layout.json",
+      "size": 1215721
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_16x16_wpr1__sram_16x16_wpr1_fd45.layout.json",
+      "size": 1215721
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/sram_4x32_wpr2/sram_4x32_wpr2_fd45.report.json",
+      "size": 1145005
+    },
+    {
+      "path": "outputs/M7_correct_golden_reference/current_supported_config/extracted/full_layout_collection/_all_gds_and_reports/sram_4x32_wpr2__sram_4x32_wpr2_fd45.report.json",
+      "size": 1145005
+    },
+    {
+      "path": "docs/openyield_layout_prototype_generation_report.json",
+      "size": 1123049
+    },
+    {
+      "path": "outputs/M11A_module_gds_qualification/current_supported_config/module_gds_qualification_annotated_debug.gds",
+      "size": 1085316
+    },
+    {
+      "path": "outputs/M11A_module_gds_qualification/current_supported_config/module_gds_qualification_review.gds",
+      "size": 1085262
+    },
+    {
+      "path": "outputs/M12C2_control_logic_physical_library_qualification/current_supported_config/DATA_DFF_cell_drc.lyrdb",
+      "size": 1071803
+    },
+    {
+      "path": "outputs/M12C2_control_logic_physical_library_qualification/current_supported_config/ADDR_DFF_cell_drc.lyrdb",
+      "size": 1071803
+    },
+    {
+      "path": "outputs/M11A_module_gds_qualification/current_supported_config/module_gds_qualification_clean_review.gds",
+      "size": 1046726
+    }
+  ],
+  "source_tracked_evidence_stats": {
+    "tracked_evidence_files": 342,
+    "tracked_evidence_bytes": 19651488
+  }
+}

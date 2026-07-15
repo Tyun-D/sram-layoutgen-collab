@@ -20,7 +20,9 @@ seal_repo_copy() {
   if git -C "$repo" ls-files --others --exclude-standard -z | grep -qz .; then
     git -C "$repo" ls-files --others --exclude-standard -z | xargs -0 git -C "$repo" add --
   fi
-  git -C "$repo" -c user.name='Test' -c user.email='test@example.com' commit --quiet -m 'test baseline'
+  if [[ -n "$(git -C "$repo" status --short)" ]]; then
+    git -C "$repo" -c user.name='Test' -c user.email='test@example.com' commit --quiet -m 'test baseline'
+  fi
 }
 
 cp -a "$REPO_ROOT" "$tmpdir/repo"

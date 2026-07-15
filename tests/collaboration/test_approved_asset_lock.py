@@ -40,10 +40,12 @@ def copy_repo(target: Path) -> None:
     ).splitlines()
     if extra:
         subprocess.run(["git", "-C", str(target), "add", "--", *extra], check=True)
-    subprocess.run(
-        ["git", "-C", str(target), "-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "--quiet", "-m", "test baseline"],
-        check=True,
-    )
+    status = subprocess.check_output(["git", "-C", str(target), "status", "--short"], text=True).strip()
+    if status:
+        subprocess.run(
+            ["git", "-C", str(target), "-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "--quiet", "-m", "test baseline"],
+            check=True,
+        )
 
 
 def run_checker(repo: Path, openyield: Path) -> subprocess.CompletedProcess[str]:

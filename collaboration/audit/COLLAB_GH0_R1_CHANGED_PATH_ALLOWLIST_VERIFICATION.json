@@ -1,0 +1,13 @@
+{
+  "diff_range": "f6b9777e1779cdf1d62669add3ff79fa1a2e15c7..INDEX",
+  "every_changed_path_evaluated": true,
+  "changed_path_count": 23,
+  "unclassified_path_count": 0,
+  "disallowed_path_count": 0,
+  "gds_changed_count": 0,
+  "main_ledger_eda_state_changed_count": 0,
+  "module_implementation_changed_count": 0,
+  "openyield_changed_count": 0,
+  "forbidden_artifact_changed_count": 0,
+  "pass": true
+}

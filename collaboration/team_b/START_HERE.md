@@ -9,8 +9,9 @@ Close the remaining OpenYield control-support module backlog without touching pr
 ### A. Current Team-B GitHub collaboration baseline
 
 - Branch: `collab/team-b-control-support`
-- Required collaboration base: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
-- Startup rule: current `HEAD` may move forward later, but it must keep `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7` as an ancestor.
+- Original lightweight snapshot base: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+- Required Team-B startup hardening ancestor: `f7d404b091f7a87d7ec42b0c540b6c29088ff79c`
+- Startup rule: current `HEAD` may move forward later, but it must keep `f7d404b091f7a87d7ec42b0c540b6c29088ff79c` as an ancestor.
 
 ### B. Upstream full-project technical baseline
 

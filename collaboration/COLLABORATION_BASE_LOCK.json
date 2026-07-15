@@ -1,14 +1,16 @@
 {
   "lightweight_repository_role": "LIGHTWEIGHT_GITHUB_COLLABORATION_REPOSITORY",
   "required_branch": "collab/team-b-control-support",
-  "required_base_commit": "f6b9777e1779cdf1d62669add3ff79fa1a2e15c7",
+  "original_snapshot_base_commit": "f6b9777e1779cdf1d62669add3ff79fa1a2e15c7",
+  "required_startup_hardening_ancestor": "f7d404b091f7a87d7ec42b0c540b6c29088ff79c",
   "upstream_full_repository_commit": "e74054e0fc5a15b28a2bc8c9d132b207a80c6538",
   "upstream_accepted_technical_commit": "480ca5200f31bb0c21cdcfbdde25ff50f40108b0",
   "openyield_locked_commit": "1c34428d8b913963c4971d093b1a7c2df97a2509",
   "startup_requirement": [
-    "Current HEAD must contain required_base_commit.",
-    "Use git merge-base --is-ancestor required_base_commit HEAD.",
+    "Current HEAD must contain required_startup_hardening_ancestor.",
+    "Use git merge-base --is-ancestor required_startup_hardening_ancestor HEAD.",
     "Future rounds do not require HEAD to remain equal to the base commit.",
-    "The required base commit must remain an ancestor of Team-B history."
+    "The original snapshot base commit is retained for provenance only.",
+    "The required startup hardening ancestor must remain an ancestor of Team-B history."
   ]
 }

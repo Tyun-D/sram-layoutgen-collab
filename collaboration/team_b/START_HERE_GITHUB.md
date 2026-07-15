@@ -3,7 +3,8 @@
 ## Baseline Map
 
 - Team-B GitHub branch: `collab/team-b-control-support`
-- Required collaboration base ancestor: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+- Original lightweight snapshot base: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+- Required Team-B startup hardening ancestor: `f7d404b091f7a87d7ec42b0c540b6c29088ff79c`
 - Upstream technical baseline: `480ca5200f31bb0c21cdcfbdde25ff50f40108b0`
 - Upstream collaboration-preparation source commit: `e74054e0fc5a15b28a2bc8c9d132b207a80c6538`
 - Owner A upstream integration branch reference: `feature/step45-clean-array-aggregation`

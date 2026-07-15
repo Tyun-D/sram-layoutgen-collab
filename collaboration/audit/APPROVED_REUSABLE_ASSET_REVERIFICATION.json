@@ -1,0 +1,140 @@
+{
+  "asset_count": 12,
+  "sha_mismatch_count": 0,
+  "gds_changed_since_f6_count": 0,
+  "gds_changed_since_f7_count": 0,
+  "assets": [
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW180_PW270_L50/PINV_NW180_PW270_L50.gds",
+      "expected_sha": "c1983a304c4f4d6564a4d2625e0e06304aff86225adb124b25fb9b03a692e397",
+      "actual_sha": "c1983a304c4f4d6564a4d2625e0e06304aff86225adb124b25fb9b03a692e397",
+      "file_size": 5934,
+      "tracked_by_git": true,
+      "git_blob_object_id": "090e8d2f44a18aa7168af2134a9da7a8529858aa",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW180_PW540_L50/PINV_NW180_PW540_L50.gds",
+      "expected_sha": "9d167b73d26491aa78afeca82b26bea19682565fb85d01f8b8c826b489dfb823",
+      "actual_sha": "9d167b73d26491aa78afeca82b26bea19682565fb85d01f8b8c826b489dfb823",
+      "file_size": 5934,
+      "tracked_by_git": true,
+      "git_blob_object_id": "2cfe6b5c41ccfabbca51a63cfbb8d326cf3ea928",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW2430_PW7290_L50/PINV_NW2430_PW7290_L50.gds",
+      "expected_sha": "d2e51d5bc3d250ee3b4bb7c59dbbd600f686598afb7a41ad2e5dcf86f8d2c006",
+      "actual_sha": "d2e51d5bc3d250ee3b4bb7c59dbbd600f686598afb7a41ad2e5dcf86f8d2c006",
+      "file_size": 11556,
+      "tracked_by_git": true,
+      "git_blob_object_id": "8615ddbd622b5a58d2c9822bff4ac12c096746bf",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW250_PW500_L50/PINV_NW250_PW500_L50.gds",
+      "expected_sha": "aebeb6ce10b1bd8c30fbe08c65eea35b66c784546673a89ceacdc7c4245956fa",
+      "actual_sha": "aebeb6ce10b1bd8c30fbe08c65eea35b66c784546673a89ceacdc7c4245956fa",
+      "file_size": 5934,
+      "tracked_by_git": true,
+      "git_blob_object_id": "f9ee1a8dd8344eb5cde1683927405ce4dd25f7d2",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW270_PW810_L50/PINV_NW270_PW810_L50.gds",
+      "expected_sha": "d85f7dfbbad4983fe216e07c30dfcf3081041e55e0638061cec676944b53b244",
+      "actual_sha": "d85f7dfbbad4983fe216e07c30dfcf3081041e55e0638061cec676944b53b244",
+      "file_size": 6454,
+      "tracked_by_git": true,
+      "git_blob_object_id": "e7d264a2d05e8da37bebe58f8c0db019f37e7df6",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW360_PW1080_L50/PINV_NW360_PW1080_L50.gds",
+      "expected_sha": "8ba5643965c913c37d6b4be68b8f69ec22307f774b688f8649174386fe356ab7",
+      "actual_sha": "8ba5643965c913c37d6b4be68b8f69ec22307f774b688f8649174386fe356ab7",
+      "file_size": 6464,
+      "tracked_by_git": true,
+      "git_blob_object_id": "dd20f36dd1a6f3f262dfa30de538854bc0fdaa4c",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW450_PW1350_L50/PINV_NW450_PW1350_L50.gds",
+      "expected_sha": "b418971b80d93e4d2fdf5e6aafba270d3e695580b0ba1dd0fdbd388925a61980",
+      "actual_sha": "b418971b80d93e4d2fdf5e6aafba270d3e695580b0ba1dd0fdbd388925a61980",
+      "file_size": 6984,
+      "tracked_by_git": true,
+      "git_blob_object_id": "4e5a577cf2b3bf60798cb93afd2a9f105062db4b",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW90_PW270_L50/PINV_NW90_PW270_L50.gds",
+      "expected_sha": "68f75773e2869548ab559556d5eee2764f836a41ccd2bceb29bc3633360891a2",
+      "actual_sha": "68f75773e2869548ab559556d5eee2764f836a41ccd2bceb29bc3633360891a2",
+      "file_size": 5930,
+      "tracked_by_git": true,
+      "git_blob_object_id": "b78a8013fe8e3b54fa30d69422a2922d28664b34",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW910_PW2430_L50/PINV_NW910_PW2430_L50.gds",
+      "expected_sha": "d842509285b2b8b1d86a106509f4e04fc5bb47c5f72d143bb419cc65edbd4c21",
+      "actual_sha": "d842509285b2b8b1d86a106509f4e04fc5bb47c5f72d143bb419cc65edbd4c21",
+      "file_size": 7896,
+      "tracked_by_git": true,
+      "git_blob_object_id": "ef0c78be9f9b404ffea959515c1dc4bb5ae06f6b",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/TRANSMISSION_GATE_NW250_PW500_L50/TRANSMISSION_GATE_NW250_PW500_L50.gds",
+      "expected_sha": "3546b73701c55e088f206cb06469afd8da0cfbd7d3aa278eeb674668c1877e2d",
+      "actual_sha": "3546b73701c55e088f206cb06469afd8da0cfbd7d3aa278eeb674668c1877e2d",
+      "file_size": 6514,
+      "tracked_by_git": true,
+      "git_blob_object_id": "9f41184cd2e2ed61bcbdfe7d66b079490cbc7d1c",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/M12C4ACH_dff_reusable_release/DFF_reusable_clean.gds",
+      "expected_sha": "f6995536077a191c31e10644bbfcfb4075cda64b7da131987c70a59353c4e45d",
+      "actual_sha": "f6995536077a191c31e10644bbfcfb4075cda64b7da131987c70a59353c4e45d",
+      "file_size": 33864,
+      "tracked_by_git": true,
+      "git_blob_object_id": "4a82d310b2107ce3b6d8612fa24f1222abd4fea1",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    },
+    {
+      "relative_path": "outputs/Wave3_DFF_BUF_reusable_release/DFF_BUF_reusable_clean.gds",
+      "expected_sha": "f80dbdb1b9f5852c90801cdbee823db945a64693f4e4bec53381d533b48d6299",
+      "actual_sha": "f80dbdb1b9f5852c90801cdbee823db945a64693f4e4bec53381d533b48d6299",
+      "file_size": 56154,
+      "tracked_by_git": true,
+      "git_blob_object_id": "8250bcf5991f5612c180099b0d66449ffd2b04c1",
+      "match": true,
+      "changed_since_f6": false,
+      "changed_since_f7": false
+    }
+  ]
+}

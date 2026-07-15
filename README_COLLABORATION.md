@@ -3,7 +3,8 @@
 Current lightweight collaboration branch:
 
 - `collab/team-b-control-support`
-- required base ancestor: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+- original lightweight snapshot base: `f6b9777e1779cdf1d62669add3ff79fa1a2e15c7`
+- required Team-B startup hardening ancestor: `f7d404b091f7a87d7ec42b0c540b6c29088ff79c`
 
 Upstream references:
 

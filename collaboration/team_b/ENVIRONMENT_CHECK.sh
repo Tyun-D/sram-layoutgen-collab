@@ -2,7 +2,8 @@
 set -euo pipefail
 
 readonly REQUIRED_BRANCH="collab/team-b-control-support"
-readonly REQUIRED_BASE_COMMIT="f6b9777e1779cdf1d62669add3ff79fa1a2e15c7"
+readonly ORIGINAL_SNAPSHOT_BASE_COMMIT="f6b9777e1779cdf1d62669add3ff79fa1a2e15c7"
+readonly REQUIRED_STARTUP_HARDENING_ANCESTOR="f7d404b091f7a87d7ec42b0c540b6c29088ff79c"
 readonly REQUIRED_OPENYIELD_COMMIT="1c34428d8b913963c4971d093b1a7c2df97a2509"
 
 fail() {
@@ -44,9 +45,11 @@ check_project_branch_and_history() {
   branch="$(git -C "$TEAM_B_PROJECT_ROOT" branch --show-current)"
   head="$(git -C "$TEAM_B_PROJECT_ROOT" rev-parse HEAD)"
   [[ "$branch" == "$REQUIRED_BRANCH" ]] || fail "expected branch $REQUIRED_BRANCH, got $branch"
-  git -C "$TEAM_B_PROJECT_ROOT" merge-base --is-ancestor "$REQUIRED_BASE_COMMIT" HEAD || fail "required collaboration base is not an ancestor of HEAD"
+  git -C "$TEAM_B_PROJECT_ROOT" merge-base --is-ancestor "$REQUIRED_STARTUP_HARDENING_ANCESTOR" HEAD || fail "required startup hardening ancestor is not an ancestor of HEAD"
   echo "project_branch=$branch"
   echo "project_head=$head"
+  echo "original_snapshot_base_commit=$ORIGINAL_SNAPSHOT_BASE_COMMIT"
+  echo "required_startup_hardening_ancestor=$REQUIRED_STARTUP_HARDENING_ANCESTOR"
 }
 
 check_project_clean() {

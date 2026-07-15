@@ -1,0 +1,12 @@
+{
+  "snapshot_commit": "02c710fc29915841962feeaa8f6c48754c0d45f0",
+  "upstream_source_commit": "e74054e0fc5a15b28a2bc8c9d132b207a80c6538",
+  "accepted_technical_base_commit": "480ca5200f31bb0c21cdcfbdde25ff50f40108b0",
+  "openyield_locked_commit": "1c34428d8b913963c4971d093b1a7c2df97a2509",
+  "file_count": 1263,
+  "repository_size_bytes": 15965929,
+  "branch_list": [
+    "collab/team-b-control-support",
+    "* main"
+  ]
+}

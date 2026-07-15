@@ -1,0 +1,13 @@
+{
+  "clone_main_checkout": "PASS",
+  "clone_team_b_checkout": "PASS",
+  "status_clean": true,
+  "missing_required": [],
+  "missing_approved_reusable_gds": [],
+  "approved_gds_sha_mismatch": [],
+  "forbidden_artifacts_found": [],
+  "owner_a_path_count": 0,
+  "secret_hits": [],
+  "no_original_project_dependency_required": true,
+  "gds_generation_performed": false
+}

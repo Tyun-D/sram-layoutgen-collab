@@ -1,0 +1,218 @@
+{
+  "total_files": 1263,
+  "total_bytes": 15965929,
+  "largest_50_files": [
+    {
+      "path": "outputs/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore/current_supported_config/ADDR_DFF_DFF_conductive_obstacle_map.json",
+      "size": 817097
+    },
+    {
+      "path": "docs/mapping/M12_workdir_asset_evidence_inventory.csv",
+      "size": 495764
+    },
+    {
+      "path": "docs/mapping/M12N2_clean_top_nets.csv",
+      "size": 432637
+    },
+    {
+      "path": "docs/Wave3_DFF_BUF_child_conductive_obstacle_map.json",
+      "size": 350538
+    },
+    {
+      "path": "docs/mapping/M12C4R2_concrete_instance_matrix.csv",
+      "size": 276532
+    },
+    {
+      "path": "outputs/Wave3H1_DFF_BUF_release_evidence_hardening/current_supported_config/physical_connectivity_graph.json",
+      "size": 271808
+    },
+    {
+      "path": "technology/freepdk45/openyield_L2_placement_abutment_rule_library.json",
+      "size": 269482
+    },
+    {
+      "path": "sram_layoutgen/standalone.py",
+      "size": 213196
+    },
+    {
+      "path": "docs/mapping/M12N2_clean_top_instances.csv",
+      "size": 182884
+    },
+    {
+      "path": "docs/mapping/M12O_openram_reference_inventory.csv",
+      "size": 167856
+    },
+    {
+      "path": "scripts/Wave4A_R2_ADDR_DFF_physical_interface_and_negative_regression_restore.py",
+      "size": 126842
+    },
+    {
+      "path": "PROJECT_LAYOUTGEN_OPENYIELD_STATUS.json",
+      "size": 123348
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/sram_physical_rule_extraction.py",
+      "size": 115807
+    },
+    {
+      "path": "scripts/Wave4A_ADDR_DFF_source_topology_and_binding_lock.py",
+      "size": 97300
+    },
+    {
+      "path": "docs/mapping/openyield_module_generator_inventory.md",
+      "size": 90480
+    },
+    {
+      "path": "docs/mapping/openyield_module_generator_inventory.csv",
+      "size": 89172
+    },
+    {
+      "path": "docs/mapping/M10_source_backed_net_trace.csv",
+      "size": 82606
+    },
+    {
+      "path": "outputs/M12C3A4_canonical_primitive_label_cleanup/current_supported_config/reusable_cells/PINV_NW2430_PW7290_L50/PINV_NW2430_PW7290_L50_connectivity.json",
+      "size": 80290
+    },
+    {
+      "path": "scripts/Wave3H1_DFF_BUF_release_evidence_hardening_and_ledger_reconciliation.py",
+      "size": 75162
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/M4E_openyield_integration_feasibility.py",
+      "size": 74134
+    },
+    {
+      "path": "technology/freepdk45/tech/freepdk45.lyp",
+      "size": 74031
+    },
+    {
+      "path": "docs/mapping/openyield_C0_complete_gds_gap_matrix.md",
+      "size": 72756
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/layout_intent.py",
+      "size": 71997
+    },
+    {
+      "path": "scripts/Wave3H1_R1_DFF_BUF_evidence_finalization_repair.py",
+      "size": 71060
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/top_level_assembly.py",
+      "size": 69571
+    },
+    {
+      "path": "scripts/M12O_openram_openyield_gap_audit.py",
+      "size": 69426
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/generator_architecture.py",
+      "size": 67755
+    },
+    {
+      "path": "docs/mapping/openyield_C0_complete_gds_gap_matrix.csv",
+      "size": 67728
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/top_level_validation.py",
+      "size": 65906
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/module_semantics.py",
+      "size": 65226
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/module_gds_generators.py",
+      "size": 62804
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/complete_gds_gap_audit.py",
+      "size": 61739
+    },
+    {
+      "path": "scripts/M11V_routing_power_connectivity_verification.py",
+      "size": 61264
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/netlist_to_gds_readiness.py",
+      "size": 59291
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/routing_power_pin.py",
+      "size": 57011
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/placement_abutment_rules.py",
+      "size": 56397
+    },
+    {
+      "path": "scripts/M11D_post_sense_amp_analysis.py",
+      "size": 56265
+    },
+    {
+      "path": "outputs/Wave3_DFF_BUF_reusable_release/DFF_BUF_reusable_clean.gds",
+      "size": 56154
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/T1_openyield_file_inventory.py",
+      "size": 55416
+    },
+    {
+      "path": "scripts/M11C2_wordline_driver_smoke_substitution.py",
+      "size": 54390
+    },
+    {
+      "path": "docs/mapping/M12C3A4R_review_atlas_reference_matrix.csv",
+      "size": 52302
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/module_semantic_contracts.py",
+      "size": 51593
+    },
+    {
+      "path": "scripts/M12C_control_logic_gap_definition.py",
+      "size": 51271
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/physical_primitive_library.py",
+      "size": 51080
+    },
+    {
+      "path": "docs/mapping/openyield_placement_rule_matrix.md",
+      "size": 51079
+    },
+    {
+      "path": "scripts/M11B_pin_bbox_rail_metadata.py",
+      "size": 49825
+    },
+    {
+      "path": "scripts/M12N_lock_openyield_authoritative_netlist.py",
+      "size": 49644
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/final_validation_handoff.py",
+      "size": 49570
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/M5_openyield_layoutgen_integration.py",
+      "size": 49507
+    },
+    {
+      "path": "sram_layoutgen/openyield_adapter/drc_marker_triage.py",
+      "size": 49498
+    }
+  ],
+  "gds_count": 38,
+  "gds_bytes": 394940,
+  "json_count": 153,
+  "json_bytes": 2533813,
+  "evidence_binary_count": 0,
+  "tar_gz_count": 0,
+  "bundle_count": 0,
+  "lyrdb_count": 0,
+  "annotated_gds_count": 0,
+  "review_atlas_gds_count": 0,
+  "approved_reusable_gds_count": 12,
+  "oversize_files_over_50_mib": []
+}

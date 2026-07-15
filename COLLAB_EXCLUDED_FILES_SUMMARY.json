@@ -1,0 +1,12 @@
+{
+  "excluded_by_policy_examples": [
+    "*.tar.gz",
+    "*.bundle",
+    "*.patch",
+    "*.lyrdb",
+    "*annotated*.gds",
+    "*review_atlas*.gds",
+    "collaboration/artifacts/"
+  ],
+  "excluded_tracked_candidates_count": 3085
+}
